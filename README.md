@@ -11,12 +11,17 @@ A simple 2D reconstruction of the classic *Flappy Bird* mobile game
 
 ## 🚀 Key Technical Features
 1. **Physics based Gameplay:**
-   Uses `Rigidbody2D` and `linearVelocity` for the "weight" and "flap" mechanic of the bird
-2. **Pipe movement:**
-   -
-3. **Infinite Pipe:**
-   -
-4. **Score System:**
+   - `Rigidbody2D` for the "weight" of the bird
+   - `Circle Collider 2D` for the bird to be able to "collide" into the pipe
+   - `linearVelocity`  for the "flap" mechanic of the bird
+2. **Pipe and its movement:**
+   - `Box Collider 2D` for the pipe to be able to "block" the bird 
+   - `Time.deltaTime` to ensure the movement speed will not be affected by frame rate
+   - Converted into a `Prefabricated GameObject`
+4. **Infinite Pipe:**
+   - `Instiantiate` to spawn in new prefab
+   - added a self determined timer so that the pipe do not spawn at every frame
+5. **Score System:**
    -
 
 ## 📦 Third-Party Assets Used
